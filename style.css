@@ -1,0 +1,95 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #e8e1f5, #d4c5f0);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        ul {
+            list-style: none;
+            background: linear-gradient(135deg, #6b46c1, #8b5fbf, #a855f7);
+            border-bottom-right-radius: 24px;
+            border-bottom-left-radius: 24px;
+            padding: 20px 40px;
+            box-shadow: 0 20px 40px rgba(107, 70, 193, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-width: 400px;
+            position: relative;
+            overflow: hidden;
+           
+        }
+
+        ul::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+    
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            gap: 8px;
+            overflow: hidden;
+            width: auto;
+            min-width: 48px;
+        }
+
+        li:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+            padding: 12px 16px;
+        }
+
+        .icon {
+            width: 24px;
+            height: 24px;
+            color: white;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        a {
+            color: white;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: none;
+            opacity: 0;
+            transform: translateX(-10px);
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            width: 0;
+            overflow: hidden;
+        }
+
+        li:hover a {
+            opacity: 1;
+            transform: translateX(0);
+            width: auto;
+        }
+
+
+ 
+ 
